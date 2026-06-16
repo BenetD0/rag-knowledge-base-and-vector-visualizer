@@ -1,2 +1,2 @@
-![2D Visualization](3D.png)
-![3D Visualization](2D.png)
+![2D Visualization](assets/2D.png)
+![3D Visualization](assets/3D.png)
